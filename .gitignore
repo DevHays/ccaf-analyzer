@@ -1,0 +1,22 @@
+# Pages de résultats et tout ce qui en dérive.
+# Ces fichiers contiennent les énoncés verbatim des examens blancs :
+# ils restent locaux et ne sont jamais publiés.
+*.html
+*_files/
+*.zip
+resultats.*
+analyse.md
+20??-??-??-*.md
+sessions/
+
+# Notes personnelles (scores, liens d'artifacts privés)
+MES-RESSOURCES.md
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
